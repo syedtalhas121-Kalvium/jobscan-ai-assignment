@@ -36,3 +36,6 @@ Token numbers must be copied from actual production Render `[AI_USAGE]` logs aft
 
 ## Deployment Documentation
 See [`DEPLOYMENT_LOG.md`](./DEPLOYMENT_LOG.md) for pre-deployment checks, deployment timestamps, failures and fixes, live endpoint evidence, and the production token-cost calculation.
+
+## Submission Status
+The repository is public and the feature branch is prepared for review. Render deployment was skipped by request; production URL and token-cost evidence remain explicitly marked as pending in `DEPLOYMENT_LOG.md`.
